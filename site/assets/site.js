@@ -4,9 +4,8 @@
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
   document.documentElement.classList.add('js');
 
-  // Remember the language the visitor picks, and keep their place on the page when switching.
+  // Keep the visitor's place on the page when switching.
   $$('[data-lang]').forEach(a => a.addEventListener('click', () => {
-    try { localStorage.setItem('lang', a.dataset.lang); } catch { /* storage blocked: nothing to remember */ }
     if (location.hash) a.hash = location.hash;
   }));
 
