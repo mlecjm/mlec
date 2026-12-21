@@ -58,7 +58,7 @@ h3 { font-size: 1rem; line-height: 1.5; }
 .hero h1 { font-size: clamp(2rem, 1.4rem + 2.4vw, 2.875rem); line-height: 1.15; }
 .hero h1 small { display: block; font-size: .5em; margin-top: .4em; }
 .role { margin-top: .75rem; color: var(--soft); font-size: 1.0625rem; }
-.statement { margin-top: 1.5rem; font-size: 1.3125rem; line-height: 1.5; max-width: 34rem; color: var(--blue); }
+.statement { margin-top: 1.25rem; font-size: 1.1875rem; font-style: italic; line-height: 1.55; max-width: 42rem; color: var(--blue); }
 .portrait { width: 100%; margin-top: 2rem; }
 
 .about { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 20rem); gap: var(--gap); padding-block: clamp(2rem, 4vw, 3rem); }
